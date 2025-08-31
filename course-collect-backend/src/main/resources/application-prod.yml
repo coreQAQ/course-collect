@@ -1,0 +1,31 @@
+server:
+  port: 8080
+spring:
+  # 数据库配置
+  datasource:
+    url: jdbc:mysql:// # TODO
+    username: # TODO
+    password: # TODO
+  # Redis 配置
+  redis:
+    database: # TODO
+    host: # TODO
+    port: # TODO
+    password: # TODO
+# 对象存储
+cos:
+  client:
+    accessKey: # TODO
+    secretKey: # TODO
+    region: # TODO
+    bucket: # TODO
+# 生产环境关闭日志
+mybatis-plus:
+  configuration:
+    log-impl: ''
+# 接口文档配置
+knife4j:
+  basic:
+    enable: true
+    username: # TODO
+    password: # TODO

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.core.coursecollect.mapper.StudentMapper">
+
+    <resultMap id="BaseResultMap" type="com.core.coursecollect.model.entity.Student">
+            <id property="id" column="id" jdbcType="BIGINT"/>
+            <result property="stuNumber" column="stuNumber" jdbcType="VARCHAR"/>
+            <result property="stuPassword" column="stuPassword" jdbcType="VARCHAR"/>
+            <result property="stuName" column="stuName" jdbcType="VARCHAR"/>
+            <result property="avatarUrl" column="avatarUrl" jdbcType="VARCHAR"/>
+            <result property="stuRole" column="stuRole" jdbcType="VARCHAR"/>
+            <result property="createTime" column="createTime" jdbcType="TIMESTAMP"/>
+            <result property="updateTime" column="updateTime" jdbcType="TIMESTAMP"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,stuNumber,stuPassword,
+        stuName,avatarUrl,stuRole,
+        createTime,updateTime
+    </sql>
+</mapper>

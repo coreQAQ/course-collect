@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.core.coursecollect.mapper.SubmissionMapper">
+
+    <resultMap id="BaseResultMap" type="com.core.coursecollect.model.entity.Submission">
+            <id property="id" column="id" jdbcType="BIGINT"/>
+            <result property="stuId" column="stuId" jdbcType="BIGINT"/>
+            <result property="courseId" column="courseId" jdbcType="BIGINT"/>
+            <result property="submitStatus" column="submitStatus" jdbcType="TINYINT"/>
+            <result property="createTime" column="createTime" jdbcType="TIMESTAMP"/>
+            <result property="submitTime" column="submitTime" jdbcType="TIMESTAMP"/>
+            <result property="isDelete" column="isDelete" jdbcType="TINYINT"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,stuId,courseId,
+        submitStatus,createTime,submitTime,
+        isDelete
+    </sql>
+</mapper>
